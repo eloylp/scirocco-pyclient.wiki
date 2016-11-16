@@ -1,7 +1,6 @@
 * [Introduction](home)
 * [Application layers](Application-layers)
     * [Public Interface](Public-interface)
-        * [Response object](Public-interface-response)
     * [HTTP DAO](Http-dao)
         * [Response object](Http-dao-response)
         * [Exceptions](Http-dao-exceptions)
