@@ -7,4 +7,5 @@ Its the [object](https://github.com/eloylp/scirocco-pyclient/blob/master/scirocc
 * update_one
 * pull
 * push
+    * At this operation populating [scirocco message](../blob/master/sciroccoclient/messages.py) object is needed
 * ack
