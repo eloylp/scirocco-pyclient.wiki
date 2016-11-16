@@ -1,4 +1,5 @@
 * [Introduction](home)
+* [Application goal](Application-goal)
 * [Application layers](Application-layers)
     * [Public Interface](Public-interface)
         * [Instance](Public-interface-instance)
