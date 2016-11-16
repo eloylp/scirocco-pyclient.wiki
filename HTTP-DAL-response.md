@@ -1,0 +1,2 @@
+The HTTP DAL response behaviour must fill the [client response object](../blob/master/sciroccoclient/responses.py#L2).
+This is currently the only DAL layer. If we look at [this factory](../blob/master/sciroccoclient/clientfactory.py#L13) we can see the client building process. This time was http. Next time could be websockets ?
