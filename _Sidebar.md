@@ -1,6 +1,8 @@
 * [Introduction](home)
 * [Application layers](Application-layers)
     * [Public Interface](Public-interface)
+        * [Instance](Public-interface-instance)
+        * [Exceptions](Public-interface-exceptions)
     * [HTTP DAL](HTTP-DAL)
         * [Response object](HTTP-DAL-response)
         * [Exceptions](HTTP-DAL-exceptions)
