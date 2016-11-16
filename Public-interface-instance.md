@@ -1,2 +1,3 @@
-There will be one client instantiation for each type of client that will initialize via [this factory](../blob/master/sciroccoclient/clientfactory.py) the intended client. At the moment we only have 
-an HTTP client , so at the instantiation moment [this class](../blob/master/sciroccoclient/httpclient.py#L5) must be invoked and a [public interface](../blob/master/sciroccoclient/client.py) will be returned.
+There will be one client instantiation for each type of client that will initialize via [this factory](../blob/master/sciroccoclient/clientfactory.py) the intended client. 
+
+At the moment we only have an HTTP client , so at the instantiation moment [this class](../blob/master/sciroccoclient/httpclient.py#L5) must be invoked and a [public interface](../blob/master/sciroccoclient/client.py) will be returned.
